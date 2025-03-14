@@ -5,4 +5,5 @@ You can find the Documentation for the project [here](https://github.com/user-at
 
 Here is also a UML Diagram for the project:
 
-![Project_UML_Diagram](https://github.com/user-attachments/assets/Project_UML_Diagram)
+
+![Project_UML_Diagram](https://github.com/user-attachments/assets/b21f3fac-1b4d-41b5-9f6a-1132c27d0c19)
