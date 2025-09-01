@@ -1,6 +1,7 @@
 Welcome to the Chill-Duckie-Game wiki!
 
 You can find the Documentation for the project [here](https://github.com/user-attachments/files/19250431/Chill_Duckie_Project.pdf).
+Screencast video by Mia Dreier [here](https://github.com/BeyremHF/Chill-Duckie-Game/blob/c113fcd9cf8ee2d7fe323a3d282e00942d47d2c9/Screencast%20by%20Mia%20Dreier.mp4) (Video quality reduced after compression to bypass file size limit)
 
 
 Here is also a UML Diagram for the project:
